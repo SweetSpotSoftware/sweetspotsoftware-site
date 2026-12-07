@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CookbookCrate – Sweet Spot Software</title>
+  <meta
+    name="description"
+    content="CookbookCrate by Sweet Spot Software – Your fast, private, offline recipe box, fridge inventory tracker, and smart grocery list for Android. No account required."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff2e88'/%3E%3Cstop offset='50%25' stop-color='%23ff934f'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2308142b'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='url(%23g)' stroke-width='7'/%3E%3Ccircle cx='32' cy='32' r='10' fill='none' stroke='%23ff4d8d' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%237ce8ff'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="topbar" aria-label="Primary navigation">
+    <div class="topbar-inner">
+      <a class="nav-brand" href="./index.html">
+        <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="navRing" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ff2e88" />
+              <stop offset="50%" stop-color="#ff9c4a" />
+              <stop offset="100%" stop-color="#5ce1ff" />
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="24" fill="none" stroke="url(#navRing)" stroke-width="8" />
+          <circle cx="32" cy="32" r="11" fill="none" stroke="#ff5e8a" stroke-width="2.5" />
+          <circle cx="32" cy="32" r="4" fill="#7ce8ff" />
+        </svg>
+        <span>Sweet <span class="spot">Spot</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="./index.html">Home</a>
+        <a class="active active--warm" href="./cookbookcrate.html" aria-current="page">CookbookCrate</a>
+        <a href="./introvert-savior.html">Introvert Savior</a>
+        <a href="#support">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero page-hero--cookbook">
+    <div class="page-hero-inner">
+      <div class="breadcrumb">
+        <a href="./index.html">Sweet Spot Software</a>
+        <span aria-hidden="true">/</span>
+        <a href="./index.html#apps">Apps</a>
+        <span aria-hidden="true">/</span>
+        <span>CookbookCrate</span>
+      </div>
+
+      <div class="page-hero-header">
+        <div class="page-hero-title-group">
+          <div class="app-icon app-icon--cookbook app-icon--xl" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              <line x1="9" y1="8" x2="16" y2="8" />
+              <line x1="9" y1="12" x2="14" y2="12" />
+            </svg>
+          </div>
+          <div>
+            <h1>CookbookCrate</h1>
+            <div class="page-hero-sub">Android &middot; Offline Recipe Box, Fridge Tracker &amp; Smart Grocery List</div>
+          </div>
+        </div>
+        <span class="badge badge--live">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Featured App
+        </span>
+      </div>
+
+      <p class="page-hero-lead">
+        CookbookCrate is your fast, private, offline recipe box, fridge inventory tracker, and smart
+        grocery list—all in one clutter-free app. Save recipes from across the web or add family
+        favorites by hand, see what you can cook with ingredients you already have, and build your
+        shopping list in seconds. No account required.
+      </p>
+
+      <div class="page-hero-actions">
+        <a class="btn btn-primary" href="./privacy-policy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="mailto:sweetspotsoftwaredevelopment@gmail.com?subject=CookbookCrate%20Support">
+          Contact Support
+        </a>
+        <a class="btn btn-cyan" href="./index.html#apps">&larr; All Apps</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <!-- Deep Dive Feature Breakdown -->
+    <section class="app-card app-card--cookbook" aria-labelledby="features-heading">
+      <div class="section-heading">
+        <span class="eyebrow eyebrow--warm">Everything You Need in the Kitchen</span>
+        <h2 id="features-heading">In-Depth Features</h2>
+        <p>
+          From saving favorite dishes to tracking what's in your fridge and checking off groceries,
+          CookbookCrate keeps your whole cooking workflow fast, offline, and clutter-free.
+        </p>
+      </div>
+
+      <div class="feature-grid feature-grid--two">
+        <article class="feature">
+          <span class="feature-tag feature-tag--warm">Recipe Box</span>
+          <h3>Save &amp; Organize Your Recipes</h3>
+          <p>
+            Build a personal recipe collection stored locally on your phone—ready whether you're in
+            the kitchen or at the store.
+          </p>
+          <ul class="checklist checklist--warm">
+            <li>
+              <strong>Add &amp; Edit Offline:</strong> Store ingredients, step-by-step instructions,
+              prep &amp; cook times, servings, author, photos, and personal cooking notes locally on
+              your device.
+            </li>
+            <li>
+              <strong>Instant Web Recipe Import:</strong> Paste a recipe URL or share directly from
+              your browser to pull in recipes automatically, complete with smart tag suggestions.
+            </li>
+            <li>
+              <strong>Fast Search &amp; Custom Tag Filters:</strong> Find any dish in seconds with
+              instant search, AND/OR tag filtering, and customizable pinned Home screen tags.
+            </li>
+          </ul>
+        </article>
+
+        <article class="feature">
+          <span class="feature-tag feature-tag--warm">Fridge Keeper</span>
+          <h3>Cook With What You Have</h3>
+          <p>
+            Keep tabs on your fridge and pantry so you always know what's ready to cook before
+            anything goes to waste.
+          </p>
+          <ul class="checklist checklist--warm">
+            <li>
+              <strong>Track Your Inventory:</strong> Stock your fridge and pantry using 18 built-in
+              categories (Produce, Meats, Poultry, Fish, Shellfish, Eggs, Dairy, Spices, Herbs, and
+              more) or create custom categories, and record how much you have left.
+            </li>
+            <li>
+              <strong>Color-Coded Recipe Matching:</strong> Instantly see which saved recipes you
+              can make right now, with at-a-glance counters showing how many needed ingredients are
+              already in your fridge.
+            </li>
+            <li>
+              <strong>Fridge Backup:</strong> Export and import your Fridge Keeper list anytime via
+              CSV.
+            </li>
+          </ul>
+          <div class="match-pills" aria-label="Color-coded recipe matching legend">
+            <span class="match-pill match-pill--green">
+              <span class="match-pill-dot" aria-hidden="true"></span>
+              Green: Ready to cook
+            </span>
+            <span class="match-pill match-pill--yellow">
+              <span class="match-pill-dot" aria-hidden="true"></span>
+              Yellow: 1&ndash;3 away
+            </span>
+            <span class="match-pill match-pill--red">
+              <span class="match-pill-dot" aria-hidden="true"></span>
+              Red: Needs more
+            </span>
+          </div>
+        </article>
+
+        <article class="feature">
+          <span class="feature-tag feature-tag--warm">Smart Shopping List</span>
+          <h3>From Meal Plan to Grocery Cart in Seconds</h3>
+          <p>
+            Turn one dish—or your whole week of dinners—into an organized, de-duplicated grocery
+            list that stays synced with your Fridge Keeper inventory.
+          </p>
+          <ul class="checklist checklist--warm">
+            <li>
+              <strong>Multi-Select from Recipes:</strong> Long-press any recipe to select one or
+              multiple dishes and add all their ingredients in one tap.
+            </li>
+            <li>
+              <strong>Automatic Quantity Merging:</strong> Adding overlapping recipes—or adding the
+              same recipe twice—automatically sums and combines ingredient amounts, including
+              fractions and units.
+            </li>
+            <li>
+              <strong>Know What You Have Left:</strong> Every shopping list item shows both the
+              amount to buy and how much you currently have left in Fridge Keeper.
+            </li>
+            <li>
+              <strong>Easy Checkout &amp; Saved Lists:</strong> Tap or swipe left to mark items as
+              gotten, edit or delete items individually, and save reusable named shopping lists for
+              weekly staples or meal prep.
+            </li>
+          </ul>
+        </article>
+
+        <article class="feature">
+          <span class="feature-tag feature-tag--warm">Portability</span>
+          <h3>Share, Print &amp; Backup</h3>
+          <p>
+            Your recipes and inventory belong to you—share favorites with friends or move your
+            collection to a new phone effortlessly.
+          </p>
+          <ul class="checklist checklist--warm">
+            <li>Share cleanly formatted recipes to any messaging or email app.</li>
+            <li>Print recipes or save them as PDFs directly from Android.</li>
+            <li>
+              Export and import your full recipe collection as a CSV file whenever you switch
+              devices.
+            </li>
+            <li>Export and import your Fridge Keeper inventory via CSV anytime.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Designed for Your Kitchen & Privacy -->
+    <section class="app-card app-card--neutral" aria-labelledby="kitchen-heading">
+      <div class="section-heading">
+        <span class="eyebrow">Designed for Your Kitchen</span>
+        <h2 id="kitchen-heading">Private, Customizable &amp; Clutter-Free</h2>
+        <p>
+          Make CookbookCrate feel at home on your device while keeping complete ownership of your
+          data.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <h4>Themes &amp; Color Palettes</h4>
+          <p>
+            Customize your look with Light, Dark, or System themes paired with multiple curated
+            color palettes.
+          </p>
+        </div>
+        <div class="feature">
+          <h4>100% Offline-First &amp; Private</h4>
+          <p>
+            No account required—your recipes, fridge inventory, and shopping lists stay locally on
+            your device.
+          </p>
+        </div>
+        <div class="feature">
+          <h4>Optional Ad-Free Upgrade</h4>
+          <p>
+            Enjoy CookbookCrate for free, or choose the optional one-time &ldquo;Remove Ads
+            Forever&rdquo; upgrade in Settings for a completely ad-free experience.
+          </p>
+        </div>
+      </div>
+
+      <hr class="card-divider" />
+
+      <div class="app-footer">
+        <div class="app-footer-meta">
+          Want full details on how CookbookCrate handles data and privacy?
+        </div>
+        <a class="text-link text-link--warm" href="./privacy-policy.html">
+          Read the full CookbookCrate Privacy Policy &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- App Details Strip -->
+    <section class="app-card app-card--cookbook" aria-labelledby="details-heading">
+      <div class="section-heading">
+        <span class="eyebrow eyebrow--warm">At a Glance</span>
+        <h2 id="details-heading">App Details</h2>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-item">
+          <div class="spec-label">Platform</div>
+          <div class="spec-value">Android</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Developer</div>
+          <div class="spec-value">Sweet Spot Software</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Package Name</div>
+          <div class="spec-value"><code>com.sweetspotsoftware.cookbookcrate</code></div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Storage &amp; Pricing</div>
+          <div class="spec-value">100% Offline-First &middot; Free + Optional One-Time Ad-Free Upgrade</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="contact-card section-anchor" aria-labelledby="support-heading">
+      <div>
+        <h2 id="support-heading">Need help with CookbookCrate?</h2>
+        <p>
+          Have a question, bug report, or feature request? Send us a note and we'll be glad to help.
+        </p>
+      </div>
+      <a class="btn btn-primary" href="mailto:sweetspotsoftwaredevelopment@gmail.com?subject=CookbookCrate%20Support">
+        Email CookbookCrate Support
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./cookbookcrate.html">CookbookCrate</a>
+        <a href="./introvert-savior.html">Introvert Savior</a>
+        <a href="./privacy-policy.html">CookbookCrate Privacy Policy</a>
+      </div>
+      <div>&copy; 2026 Sweet Spot Software Development. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

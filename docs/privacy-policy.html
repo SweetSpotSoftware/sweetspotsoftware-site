@@ -3,176 +3,220 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – CookbookCrate</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #fffaf7;
-      --card: #ffffff;
-      --text: #1f1a1c;
-      --muted: #5c5156;
-      --accent: #742556;
-      --border: #e7dce2;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #171215;
-        --card: #211a1e;
-        --text: #f5edf1;
-        --muted: #bfb1b8;
-        --accent: #e091bf;
-        --border: #3a2e35;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 24px 16px 48px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    main {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 32px 28px;
-    }
-    h1 {
-      margin-top: 0;
-      margin-bottom: 6px;
-      color: var(--accent);
-      font-size: 1.9rem;
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 24px;
-    }
-    h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 1.2rem;
-      color: var(--accent);
-    }
-    p, li { font-size: 0.98rem; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
-    a { color: var(--accent); }
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.9em;
-    }
-  </style>
+  <title>Privacy Policy – CookbookCrate | Sweet Spot Software</title>
+  <meta
+    name="description"
+    content="Privacy Policy for CookbookCrate by Sweet Spot Software. Learn how your offline recipes, Fridge Keeper inventory, shopping lists, ads, and optional ad-free purchase are handled."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff2e88'/%3E%3Cstop offset='50%25' stop-color='%23ff934f'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2308142b'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='url(%23g)' stroke-width='7'/%3E%3Ccircle cx='32' cy='32' r='10' fill='none' stroke='%23ff4d8d' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%237ce8ff'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <main>
-    <h1>Privacy Policy for CookbookCrate</h1>
-    <p class="meta">
-      <strong>Developer:</strong> Sweet Spot Software<br />
-      <strong>Package Name:</strong> <code>com.sweetspotsoftware.cookbookcrate</code><br />
-      <strong>Effective Date:</strong> November 30, 2026
-    </p>
+  <nav class="topbar" aria-label="Primary navigation">
+    <div class="topbar-inner">
+      <a class="nav-brand" href="./index.html">
+        <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="navRing" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ff2e88" />
+              <stop offset="50%" stop-color="#ff9c4a" />
+              <stop offset="100%" stop-color="#5ce1ff" />
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="24" fill="none" stroke="url(#navRing)" stroke-width="8" />
+          <circle cx="32" cy="32" r="11" fill="none" stroke="#ff5e8a" stroke-width="2.5" />
+          <circle cx="32" cy="32" r="4" fill="#7ce8ff" />
+        </svg>
+        <span>Sweet <span class="spot">Spot</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="./index.html">Home</a>
+        <a class="active active--warm" href="./cookbookcrate.html">CookbookCrate</a>
+        <a href="./introvert-savior.html">Introvert Savior</a>
+      </div>
+    </div>
+  </nav>
 
-    <p>
-      CookbookCrate ("the App") is developed by Sweet Spot Software. Your privacy matters to us.
-      This Privacy Policy explains what information the App stores on your device, what limited
-      information is processed by integrated third-party services, and the choices available to you.
-    </p>
+  <header class="page-hero page-hero--cookbook">
+    <div class="page-hero-inner">
+      <div class="breadcrumb">
+        <a href="./index.html">Sweet Spot Software</a>
+        <span aria-hidden="true">/</span>
+        <a href="./cookbookcrate.html">CookbookCrate</a>
+        <span aria-hidden="true">/</span>
+        <span>Privacy Policy</span>
+      </div>
 
-    <h2>1. Local-First Storage &amp; No User Accounts</h2>
-    <p>
-      CookbookCrate does not require an account, login, or cloud subscription. All recipes you
-      create, import, edit, tag, or photograph—along with your app preferences—are stored locally
-      on your device. Sweet Spot Software does not operate servers that collect, store, or sell
-      your recipes or personal information.
-    </p>
+      <div class="page-hero-header">
+        <div>
+          <h1>Privacy Policy for CookbookCrate</h1>
+          <div class="page-hero-sub">Effective Date: December 7, 2026</div>
+        </div>
+        <a class="btn btn-secondary btn-sm" href="./cookbookcrate.html">&larr; Back to CookbookCrate</a>
+      </div>
 
-    <h2>2. Importing &amp; Refreshing Recipes from Web Links</h2>
-    <p>
-      When you paste a recipe URL, share a webpage to CookbookCrate, or tap <em>Refresh</em> on a
-      saved recipe link, your device connects directly to that third-party website to download the
-      recipe text and cover image. Sweet Spot Software does not intercept, log, or collect the URLs
-      you visit. Those websites are governed by their own privacy policies.
-    </p>
+      <p class="page-hero-lead">
+        CookbookCrate (&ldquo;the App&rdquo;) is developed by Sweet Spot Software. Your privacy
+        matters to us. This Privacy Policy explains what information the App stores locally on your
+        device, what limited information is processed by integrated third-party services, and the
+        choices available to you.
+      </p>
+    </div>
+  </header>
 
-    <h2>3. On-Device Scanning &amp; Text Recognition (Google ML Kit)</h2>
-    <p>
-      When you scan physical recipe cards or import recipe screenshots, CookbookCrate uses
-      <strong>Google ML Kit</strong> (Document Scanner and Text Recognition) to extract recipe
-      text directly <strong>on your device</strong>. Your scanned images and extracted text are
-      not uploaded to Google or Sweet Spot Software servers.
-    </p>
-    <p>
-      To maintain reliability and improve on-device machine learning performance, Google ML Kit may
-      automatically collect anonymous diagnostic and usage telemetry (such as device model, OS
-      version, app version, API latency/error codes, and per-installation or device identifiers),
-      encrypted in transit via HTTPS. Learn more in the
-      <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener noreferrer">
-        Google ML Kit Android Data Disclosure
-      </a>.
-    </p>
+  <main class="page-main">
+    <article class="app-card app-card--cookbook">
+      <div class="policy-meta">
+        <div class="spec-item">
+          <div class="spec-label">Developer</div>
+          <div class="spec-value">Sweet Spot Software</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Package Name</div>
+          <div class="spec-value"><code>com.sweetspotsoftware.cookbookcrate</code></div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">Effective Date</div>
+          <div class="spec-value">December 7, 2026</div>
+        </div>
+      </div>
 
-    <h2>4. Advertising (Google AdMob)</h2>
-    <p>
-      CookbookCrate displays banner advertisements provided by <strong>Google AdMob</strong>
-      (Google Mobile Ads SDK) to support ongoing development. To serve, measure, and protect ads
-      against fraud, the Google Mobile Ads SDK may automatically collect and share the following
-      data types (all encrypted in transit via TLS):
-    </p>
-    <ul>
-      <li><strong>Device or other IDs:</strong> such as the Android Advertising ID and App Set ID.</li>
-      <li><strong>Approximate location:</strong> inferred from your device's IP address.</li>
-      <li><strong>App interactions:</strong> such as app launches, ad impressions, and ad taps.</li>
-      <li><strong>Diagnostics &amp; crash logs:</strong> SDK performance, hang rate, and error metrics.</li>
-    </ul>
-    <p>
-      This data is used by Google for advertising, analytics, and fraud prevention/security. You
-      can reset or delete your Advertising ID or opt out of personalized ads at any time in your
-      Android device settings (<em>Settings &rarr; Google &rarr; Ads</em>). For more details, review
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
-      and
-      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
-        How Google uses information from sites or apps that use our services
-      </a>.
-    </p>
+      <div class="policy-content">
+        <h2>1. Local-First Storage &amp; No User Accounts</h2>
+        <p>
+          CookbookCrate does not require an account, login, or cloud subscription. All data you
+          create or save in the App is stored locally on your device, including:
+        </p>
+        <ul>
+          <li>
+            <strong>Recipes:</strong> ingredients, step-by-step instructions, prep &amp; cook times,
+            servings, author, photos, tags, pinned Home tags, and personal cooking notes.
+          </li>
+          <li>
+            <strong>Fridge Keeper Inventory:</strong> fridge and pantry items, remaining quantities,
+            and built-in or custom categories.
+          </li>
+          <li>
+            <strong>Smart Shopping Lists:</strong> active grocery items, checked status, and saved
+            reusable named shopping lists.
+          </li>
+          <li>
+            <strong>App Preferences:</strong> your selected Light, Dark, or System theme, curated
+            color palette, and settings.
+          </li>
+        </ul>
+        <p>
+          Sweet Spot Software does not operate servers that collect, store, or sell your recipes,
+          fridge inventory, shopping lists, or personal information.
+        </p>
 
-    <h2>5. Exporting, Printing, and Sharing</h2>
-    <p>
-      Features such as CSV export/import, printing/PDF export, and sharing formatted recipes run
-      locally using Android's system file picker, print service, and share sheet. Data is only
-      exported or shared when you explicitly initiate the action and choose a destination.
-    </p>
+        <h2>2. Importing Recipes from Web Links</h2>
+        <p>
+          When you paste a recipe URL, share a webpage directly from your browser to CookbookCrate,
+          or refresh a saved recipe link, your device connects directly to that third-party website
+          to download the recipe details and cover image. Sweet Spot Software does not intercept,
+          log, or collect the URLs you visit. Those third-party websites are governed by their own
+          privacy policies.
+        </p>
 
-    <h2>6. Data Retention &amp; Deletion</h2>
-    <p>
-      Because your recipes, notes, and photos are stored solely on your device, you have full
-      control over them. You can delete individual recipes inside the App at any time, or delete
-      all local data by clearing the App's storage in Android Settings or uninstalling the App.
-    </p>
+        <h2>3. Advertising (Google AdMob)</h2>
+        <p>
+          Unless you purchase the optional one-time <em>Remove Ads Forever</em> upgrade,
+          CookbookCrate displays advertisements provided by <strong>Google AdMob</strong> (Google
+          Mobile Ads SDK) to support ongoing development. To serve, measure, and protect ads against
+          fraud, the Google Mobile Ads SDK may automatically collect and share the following data
+          types (all encrypted in transit via TLS):
+        </p>
+        <ul>
+          <li><strong>Device or other IDs:</strong> such as the Android Advertising ID and App Set ID.</li>
+          <li><strong>Approximate location:</strong> inferred from your device's IP address.</li>
+          <li><strong>App interactions:</strong> such as app launches, ad impressions, and ad taps.</li>
+          <li><strong>Diagnostics &amp; crash logs:</strong> SDK performance, hang rate, and error metrics.</li>
+        </ul>
+        <p>
+          This data is used by Google for advertising, analytics, and fraud prevention/security. You
+          can reset or delete your Advertising ID or opt out of personalized ads at any time in your
+          Android device settings (<em>Settings &rarr; Google &rarr; Ads</em>). For more details,
+          review
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
+          and
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+            How Google uses information from sites or apps that use our services
+          </a>.
+        </p>
 
-    <h2>7. Children's Privacy</h2>
-    <p>
-      CookbookCrate is not directed to children under 13 (or the applicable age of digital consent
-      in your jurisdiction), and Sweet Spot Software does not knowingly collect personal
-      information from children.
-    </p>
+        <h2>4. In-App Purchases (Google Play Billing)</h2>
+        <p>
+          CookbookCrate offers an optional one-time <strong>Remove Ads Forever</strong> upgrade in
+          Settings for a completely ad-free experience. All purchases are processed securely through
+          <strong>Google Play Billing</strong>. Sweet Spot Software does not collect, process, or
+          store your payment card or billing details. Google Play handles payment processing and
+          purchase entitlement verification so your ad-free upgrade can be restored on devices
+          signed into the same Google Play account. Transactions are subject to
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
+          and the
+          <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>.
+        </p>
 
-    <h2>8. Changes to This Privacy Policy</h2>
-    <p>
-      We may update this Privacy Policy from time to time to reflect changes in the App or legal
-      requirements. Updates will be posted on this page with a revised effective date.
-    </p>
+        <h2>5. Exporting, Printing, and Sharing</h2>
+        <p>
+          Features such as CSV export/import for your recipe collection and Fridge Keeper inventory,
+          printing/PDF export, and sharing formatted recipes run locally using Android's system file
+          picker, print service, and share sheet. Data is only exported or shared when you
+          explicitly initiate the action and choose a destination.
+        </p>
 
-    <h2>9. Contact Us</h2>
-    <p>
-      If you have questions or requests regarding this Privacy Policy, please contact Sweet Spot
-      Software at:
-      <a href="mailto:sweetspotsoftwaredevelopment@gmail.com">sweetspotsoftwaredevelopment@gmail.com</a>.
-    </p>
+        <h2>6. Data Retention &amp; Deletion</h2>
+        <p>
+          Because your recipes, Fridge Keeper inventory, shopping lists, notes, and photos are
+          stored solely on your device, you have full control over them. You can edit or delete
+          individual items inside the App at any time, or delete all local data by clearing the
+          App's storage in Android Settings or uninstalling the App.
+        </p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          CookbookCrate is not directed to children under 13 (or the applicable age of digital
+          consent in your jurisdiction), and Sweet Spot Software does not knowingly collect personal
+          information from children.
+        </p>
+
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect changes in the App or legal
+          requirements. Updates will be posted on this page with a revised effective date.
+        </p>
+
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have questions or requests regarding this Privacy Policy, please contact Sweet Spot
+          Software at
+          <a href="mailto:sweetspotsoftwaredevelopment@gmail.com">sweetspotsoftwaredevelopment@gmail.com</a>.
+        </p>
+      </div>
+    </article>
   </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./cookbookcrate.html">CookbookCrate</a>
+        <a href="./introvert-savior.html">Introvert Savior</a>
+        <a href="./privacy-policy.html">CookbookCrate Privacy Policy</a>
+      </div>
+      <div>&copy; 2026 Sweet Spot Software Development. All rights reserved.</div>
+    </div>
+  </footer>
 </body>
 </html>
